@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="モリイ通信教育部の参考サイト。社会福祉士・精神保健福祉士の資格取得を、仕事や暮らしと両立しながら目指す通信教育コースをご紹介します。">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#e66735">
+  <title>モリイ通信教育部｜社会福祉士・精神保健福祉士 通信教育コース</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23e66735'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-family='serif' font-size='29' fill='white'%3Em%3C/text%3E%3C/svg%3E">
+  <style>
+    :root { --orange:#e66735; --orange-dark:#b94620; --ink:#243d3b; --text:#303c3b; --muted:#667471; --line:#dce4df; --pale:#f2f6f3; --peach:#fff2e9; --white:#fff; --max:1200px; }
+    *,*::before,*::after { box-sizing:border-box; }
+    html { scroll-behavior:smooth; scroll-padding-top:110px; }
+    body { margin:0; color:var(--text); background:var(--white); font-family:"Noto Sans JP","Yu Gothic",YuGothic,"Hiragino Kaku Gothic ProN",Meiryo,sans-serif; font-size:16px; line-height:1.9; -webkit-font-smoothing:antialiased; }
+    body,h1,h2,h3,p,figure,dl,dd { margin:0; }
+    a { color:inherit; text-decoration:none; text-underline-offset:5px; }
+    button { font:inherit; cursor:pointer; }
+    img { display:block; max-width:100%; height:auto; }
+    button,a,summary { -webkit-tap-highlight-color:transparent; }
+    :focus-visible { outline:3px solid #176b78; outline-offset:5px; }
+    ::selection { background:#fbd7bd; color:var(--ink); }
+    .wrap { width:min(var(--max),calc(100% - 96px)); margin-inline:auto; }
+    .section { padding-block:92px; }
+    .eyebrow { display:block; margin-bottom:13px; font-family:Arial,sans-serif; font-size:14px; font-weight:700; letter-spacing:.17em; color:var(--orange-dark); }
+    .section-title { color:var(--ink); font-size:clamp(27px,3vw,38px); line-height:1.65; letter-spacing:.06em; font-weight:700; }
+    .section-title.serif,.hero h1,.contact-title { font-family:"Yu Mincho",YuMincho,"Hiragino Mincho ProN","Noto Serif JP",serif; }
+    .section-intro { margin-top:20px; color:var(--muted); }
+    .btn { min-height:54px; display:inline-flex; align-items:center; justify-content:center; gap:12px; border:1px solid transparent; border-radius:5px; padding:13px 29px; font-size:16px; font-weight:700; line-height:1.6; transition:background .2s,transform .2s,border-color .2s; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn-primary { background:var(--orange); color:#fff; }
+    .btn-primary:hover { background:var(--orange-dark); }
+    .btn-outline { border-color:#a8b7b1; color:var(--ink); background:transparent; }
+    .btn-outline:hover { background:var(--pale); border-color:var(--ink); }
+    .btn-white { color:var(--ink); background:#fff; }
+    .btn-white:hover { background:#edf3ee; }
+    .icon { width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; flex-shrink:0; }
+    .skip { position:fixed; top:-100px; left:16px; z-index:100; background:var(--ink); color:white; padding:10px 18px; }
+    .skip:focus { top:10px; }
+    .site-header { position:sticky; top:0; z-index:40; background:rgba(255,255,255,.98); border-bottom:1px solid var(--line); }
+    .header-inner { min-height:100px; display:flex; align-items:center; justify-content:space-between; gap:28px; width:min(1440px,calc(100% - 72px)); margin:auto; }
+    .brand { display:flex; align-items:center; gap:14px; flex-shrink:0; }
+    .wordmark { font-family:Georgia,serif; color:var(--orange); font-size:33px; font-weight:700; letter-spacing:-2px; line-height:1; padding-right:15px; border-right:1px solid #d5ddd8; }
+    .brand-school { display:block; font-size:12px; letter-spacing:.02em; line-height:1.6; }
+    .brand-name { display:block; font-size:23px; letter-spacing:.14em; font-weight:700; color:var(--ink); line-height:1.5; }
+    .main-nav { display:flex; align-items:center; gap:25px; }
+    .main-nav>a:not(.btn) { font-size:14px; font-weight:700; white-space:nowrap; padding-block:9px; }
+    .main-nav>a:not(.btn):hover { color:var(--orange-dark); }
+    .header-cta { padding:13px 20px; min-height:47px; font-size:14px; }
+    .menu-button { display:none; width:48px; height:48px; background:none; border:1px solid var(--line); border-radius:4px; align-items:center; justify-content:center; flex-direction:column; gap:6px; }
+    .menu-button span { width:20px; height:2px; background:var(--ink); transition:transform .2s; }
+    .menu-button[aria-expanded="true"] span:first-child { transform:translateY(4px) rotate(45deg); }
+    .menu-button[aria-expanded="true"] span:last-child { transform:translateY(-4px) rotate(-45deg); }
+    .hero { position:relative; background:var(--pale); overflow:hidden; }
+    .hero-inner { position:relative; width:min(1440px,100%); min-height:592px; margin:auto; display:grid; grid-template-columns:48% 52%; }
+    .hero-copy { padding:68px 20px 69px max(48px,calc((1440px - var(--max))/2)); position:relative; z-index:2; }
+    .hero-kicker { display:flex; align-items:center; gap:12px; font-size:14px; color:#53655f; font-weight:700; letter-spacing:.07em; }
+    .hero-kicker::before { content:""; width:30px; height:2px; background:var(--orange); }
+    .hero h1 { margin-top:24px; font-size:clamp(42px,4.1vw,61px); line-height:1.5; letter-spacing:.08em; font-weight:700; color:var(--ink); }
+    .hero h1 em { font-style:normal; color:var(--orange-dark); }
+    .hero-subtitle { margin-top:22px; font-size:18px; font-weight:700; letter-spacing:.04em; }
+    .hero-description { margin-top:12px; color:#596b63; font-size:15px; line-height:1.95; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:27px; }
+    .hero-actions .btn { padding-inline:22px; }
+    .hero-photo { position:relative; min-width:0; }
+    .hero-photo>img { width:100%; height:100%; object-fit:cover; object-position:59% center; }
+    .hero-photo::after { content:""; position:absolute; left:0; bottom:0; width:8px; height:132px; background:var(--orange); }
+    .admission-tag { position:absolute; top:30px; right:30px; background:white; padding:14px 23px; border-radius:3px; box-shadow:0 4px 30px #182d3c0d; font-size:14px; text-align:center; line-height:1.7; }
+    .admission-tag strong { display:block; color:var(--orange-dark); font-size:19px; letter-spacing:.08em; }
+    .photo-caption { position:absolute; bottom:22px; right:25px; font-family:Arial,sans-serif; font-size:11px; letter-spacing:.18em; color:white; text-shadow:0 1px 5px #0009; }
+    .course-strip { background:var(--ink); color:white; }
+    .strip-inner { display:grid; grid-template-columns:1fr 1fr 1fr; }
+    .strip-item { padding:23px 32px; position:relative; }
+    .strip-item:first-child { padding-left:0; }
+    .strip-item+ .strip-item::before { content:""; position:absolute; top:24px; bottom:24px; left:0; width:1px; background:#ffffff30; }
+    .strip-item span { display:block; font-size:13px; color:#d3e0da; line-height:1.7; }
+    .strip-item strong { font-size:17px; font-weight:600; letter-spacing:.03em; }
+    .strip-item small { margin-left:12px; font-size:14px; font-weight:400; color:#e8eeeb; white-space:nowrap; }
+    .news { padding-block:38px 42px; }
+    .news-inner { display:grid; grid-template-columns:180px 1fr; gap:34px; align-items:center; }
+    .news-heading h2 { font-size:19px; letter-spacing:.08em; line-height:1.7; }
+    .news-heading .eyebrow { font-size:12px; margin-bottom:2px; }
+    .news-list { list-style:none; padding:0; margin:0; }
+    .news-list a { display:grid; grid-template-columns:100px 86px 1fr; gap:18px; align-items:baseline; padding:17px 0; border-bottom:1px solid var(--line); font-size:15px; }
+    .news-list a:hover .news-text { text-decoration:underline; }
+    .news-list time { font-family:Arial,sans-serif; font-size:14px; color:var(--muted); }
+    .news-category { color:var(--orange-dark); background:var(--peach); border-radius:2px; text-align:center; font-size:12px; padding:2px 7px; }
+    .about-heading { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; margin-bottom:42px; }
+    .about-heading p { color:var(--muted); line-height:2.2; }
+    .features { display:grid; grid-template-columns:repeat(3,1fr); gap:32px; }
+    .feature img { width:100%; aspect-ratio:1.5; object-fit:cover; border-radius:5px; }
+    .feature:nth-child(3) img { object-position:58% center; }
+    .feature-label { display:block; color:var(--orange-dark); font-size:13px; font-weight:700; letter-spacing:.12em; margin-top:21px; }
+    .feature h3 { margin-top:8px; font-size:21px; line-height:1.7; color:var(--ink); }
+    .feature p { margin-top:13px; color:var(--muted); font-size:15px; line-height:1.95; }
+    .courses { background:var(--pale); }
+    .heading-row { display:flex; align-items:flex-end; justify-content:space-between; gap:32px; margin-bottom:35px; }
+    .heading-row>p { max-width:470px; color:var(--muted); font-size:15px; }
+    .course-grid { display:grid; grid-template-columns:1fr 1fr; gap:28px; }
+    .course-card { padding:35px 36px 32px; background:white; border:1px solid var(--line); border-top:4px solid var(--orange); border-radius:5px; display:flex; flex-direction:column; }
+    .course-card.mental { border-top-color:#638674; }
+    .course-card .course-kind { font-size:13px; color:var(--orange-dark); font-weight:700; letter-spacing:.09em; }
+    .course-card.mental .course-kind { color:#4c705f; }
+    .course-card h3 { color:var(--ink); margin-top:11px; font-size:31px; letter-spacing:.07em; line-height:1.5; }
+    .course-card .course-label { font-size:14px; color:var(--muted); margin-top:3px; }
+    .course-card>p { margin-top:20px; font-size:15px; color:var(--muted); }
+    .course-facts { margin-top:25px; border-top:1px solid var(--line); }
+    .fact-row { display:grid; grid-template-columns:76px 1fr; gap:15px; padding-block:12px; border-bottom:1px solid var(--line); font-size:15px; }
+    .fact-row dt { color:var(--muted); }
+    .fact-row dd { font-weight:600; }
+    .fact-row dd small { font-size:13px; font-weight:400; color:var(--muted); }
+    .course-card .btn { width:100%; margin-top:27px; }
+    .course-area { margin-top:23px; color:var(--muted); font-size:14px; text-align:center; }
+    .course-area strong { color:var(--ink); margin-right:12px; }
+    .course-note { font-size:13px; color:var(--muted); text-align:center; margin-top:8px; }
+    .learning-header { text-align:center; }
+    .learning-header p { margin-top:17px; color:var(--muted); }
+    .steps { padding:0; margin:42px 0 0; list-style:none; display:grid; grid-template-columns:repeat(5,1fr); gap:24px; }
+    .step { position:relative; padding-top:19px; border-top:2px solid #cddbd3; }
+    .step::before { content:""; position:absolute; width:8px; height:8px; border:2px solid #6e8a7b; background:white; border-radius:50%; top:-5px; left:0; }
+    .step-number { color:#658371; font-family:Georgia,serif; font-size:29px; line-height:1.3; }
+    .step h3 { font-size:18px; color:var(--ink); margin-top:12px; }
+    .step p { color:var(--muted); font-size:14px; margin-top:9px; }
+    .learning-note { margin-top:28px; text-align:center; font-size:13px; color:var(--muted); }
+    .support-note { margin-top:35px; padding:23px 28px; background:var(--pale); border-radius:4px; display:flex; align-items:center; gap:22px; }
+    .support-note .icon { width:32px; height:32px; color:#64816f; }
+    .support-note strong { display:block; color:var(--ink); font-size:17px; }
+    .support-note p { color:var(--muted); font-size:14px; margin-top:3px; }
+    .admissions { background:#faf8f5; }
+    .admissions-grid { display:grid; grid-template-columns:1fr 1.15fr; gap:64px; }
+    .recruiting { display:inline-block; color:var(--orange-dark); border:1px solid #eac1a9; border-radius:3px; font-size:13px; padding:3px 12px; margin-top:23px; }
+    .admissions-copy>p { color:var(--muted); font-size:15px; margin-top:19px; }
+    .downloads { display:grid; grid-template-columns:1fr 1fr; gap:12px; align-content:start; }
+    .download { min-height:94px; padding:17px 18px; background:white; border:1px solid var(--line); border-radius:4px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+    .download:hover { border-color:var(--orange); }
+    .download strong { font-size:15px; font-weight:600; display:block; }
+    .file-type { display:block; font-family:Arial,sans-serif; font-size:11px; letter-spacing:.08em; color:var(--muted); margin-top:4px; }
+    .download .icon { width:20px; height:20px; color:#6f8277; }
+    .eligibility { margin-top:39px; padding:27px 32px; background:white; border-left:4px solid var(--orange); display:flex; align-items:center; justify-content:space-between; gap:30px; }
+    .eligibility h3 { font-size:21px; color:var(--ink); }
+    .eligibility p { font-size:14px; color:var(--muted); margin-top:5px; }
+    .eligibility .btn { flex-shrink:0; }
+    .seminar { display:grid; grid-template-columns:1fr 1fr; border:1px solid var(--line); border-radius:6px; overflow:hidden; }
+    .seminar-image { position:relative; background:var(--pale); min-height:450px; }
+    .seminar-image img { width:100%; height:100%; object-fit:cover; }
+    .seminar-image span { position:absolute; bottom:23px; left:25px; color:white; background:#243d3bd9; padding:6px 13px; font-size:13px; letter-spacing:.06em; }
+    .seminar-copy { padding:42px 42px 38px; }
+    .seminar-copy>p { margin-top:19px; color:var(--muted); font-size:15px; }
+    .seminar-modes { margin-top:28px; }
+    .seminar-mode { padding:16px 0; border-top:1px solid var(--line); }
+    .seminar-mode strong { display:block; font-size:16px; color:var(--ink); }
+    .seminar-mode span { font-size:14px; color:var(--muted); }
+    .seminar-copy .btn { width:100%; margin-top:16px; }
+    .faq { background:var(--pale); }
+    .faq-inner { display:grid; grid-template-columns:310px 1fr; gap:75px; }
+    .faq-heading>p { margin-top:20px; color:var(--muted); font-size:15px; }
+    .faq-list details { border-bottom:1px solid #ccd8d0; }
+    .faq-list details:first-child { border-top:1px solid #ccd8d0; }
+    .faq-list summary { padding:22px 38px 22px 36px; list-style:none; cursor:pointer; position:relative; font-size:16px; font-weight:600; color:var(--ink); }
+    .faq-list summary::-webkit-details-marker { display:none; }
+    .faq-list summary::before { content:"Q"; position:absolute; left:0; top:20px; font-family:Georgia,serif; font-size:23px; font-weight:400; color:#6a8576; }
+    .faq-list summary::after { content:"+"; position:absolute; right:3px; top:19px; font-size:24px; font-weight:400; color:#577365; }
+    .faq-list details[open] summary::after { content:"−"; }
+    .faq-list details>p { padding:0 25px 24px 36px; font-size:15px; color:var(--muted); }
+    .faq-list details[open] { background:#ffffff70; }
+    .contact { color:#fff; background:var(--ink); text-align:center; padding:70px 0 75px; }
+    .contact .eyebrow { color:#efb391; }
+    .contact-title { font-size:clamp(28px,3vw,38px); letter-spacing:.08em; line-height:1.8; }
+    .contact p { color:#d0dfd6; margin-top:14px; font-size:15px; }
+    .contact-actions { display:flex; gap:16px; justify-content:center; margin-top:30px; }
+    .contact-actions .btn { min-width:230px; }
+    .site-footer { padding:44px 0 20px; }
+    .footer-top { display:flex; justify-content:space-between; gap:35px; align-items:flex-start; }
+    .footer-school { font-size:15px; line-height:1.8; color:var(--ink); }
+    .footer-school strong { display:block; font-size:19px; margin-bottom:10px; }
+    .footer-school p { font-size:13px; color:var(--muted); }
+    .footer-links { display:flex; flex-wrap:wrap; gap:10px 24px; font-size:13px; color:var(--muted); }
+    .footer-links a:hover { text-decoration:underline; }
+    .footer-bottom { margin-top:32px; border-top:1px solid var(--line); padding-top:17px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:7px 20px; font-size:11px; color:var(--muted); }
+    .mobile-actions { display:none; }
+    .toast { position:fixed; bottom:28px; left:50%; transform:translate(-50%,20px); z-index:80; max-width:calc(100% - 32px); width:max-content; padding:14px 24px; border-radius:5px; background:var(--ink); box-shadow:0 4px 25px #0002; color:white; font-size:14px; opacity:0; pointer-events:none; transition:opacity .2s,transform .2s; }
+    .toast.is-visible { transform:translate(-50%,0); opacity:1; }
+    @media (min-width:1441px) { .hero-inner { min-height:610px; } }
+    @media (max-width:1199px) {
+      .header-inner { width:calc(100% - 48px); min-height:90px; }
+      .main-nav { gap:18px; }
+      .main-nav>a:not(.btn) { font-size:13px; }
+      .brand-school { font-size:10px; }
+      .brand-name { font-size:21px; }
+      .wordmark { font-size:29px; }
+      .header-cta { padding-inline:14px; font-size:13px; }
+      .hero-copy { padding-left:48px; }
+      .hero h1 { font-size:49px; }
+      .hero-actions { gap:10px; }
+      .hero-actions .btn { padding-inline:18px; font-size:14px; }
+      .strip-item { padding-inline:22px; }
+      .strip-item strong { font-size:15px; }
+      .strip-item small { display:block; margin-left:0; margin-top:2px; }
+      .course-card { padding-inline:28px; }
+      .admissions-grid { gap:40px; }
+      .seminar-copy { padding:32px; }
+      .faq-inner { grid-template-columns:250px 1fr; gap:45px; }
+    }
+    @media (max-width:991px) {
+      html { scroll-padding-top:95px; }
+      .wrap { width:calc(100% - 64px); }
+      .section { padding-block:68px; }
+      .header-inner { min-height:85px; width:calc(100% - 48px); }
+      .brand-school { font-size:11px; }
+      .brand-name { font-size:21px; }
+      .menu-button { display:flex; }
+      .main-nav { display:none; position:absolute; left:0; right:0; top:100%; background:#fff; padding:15px 32px 25px; border-bottom:1px solid var(--line); box-shadow:0 10px 16px #243d3b0a; }
+      .main-nav.is-open { display:flex; flex-direction:column; align-items:stretch; gap:0; }
+      .main-nav>a:not(.btn) { font-size:16px; padding-block:13px; border-bottom:1px solid var(--line); }
+      .main-nav .btn { margin-top:17px; }
+      .hero-inner { grid-template-columns:50% 50%; min-height:530px; }
+      .hero-copy { padding:53px 22px 48px 32px; }
+      .hero-kicker { font-size:12px; gap:8px; }
+      .hero-kicker::before { width:17px; }
+      .hero h1 { font-size:41px; margin-top:22px; }
+      .hero-subtitle { font-size:16px; margin-top:20px; }
+      .hero-description { font-size:14px; }
+      .hero-actions { flex-direction:column; align-items:flex-start; margin-top:22px; }
+      .hero-actions .btn { min-width:228px; }
+      .hero-photo>img { object-position:59% center; }
+      .admission-tag { top:20px; right:20px; padding:10px 16px; font-size:12px; }
+      .admission-tag strong { font-size:17px; }
+      .photo-caption { font-size:10px; right:15px; }
+      .strip-item { padding:19px 18px; }
+      .strip-item span { font-size:11px; }
+      .strip-item strong { font-size:14px; }
+      .strip-item small { font-size:13px; }
+      .news-inner { grid-template-columns:125px 1fr; gap:25px; }
+      .news-list a { grid-template-columns:90px 75px 1fr; gap:12px; font-size:14px; }
+      .about-heading { gap:35px; }
+      .about-heading p { font-size:14px; }
+      .features { gap:22px; }
+      .feature h3 { font-size:18px; }
+      .feature p { font-size:14px; }
+      .feature-label { font-size:11px; }
+      .heading-row { display:block; }
+      .heading-row>p { margin-top:20px; }
+      .course-grid { gap:20px; }
+      .course-card { padding:25px 24px; }
+      .course-card h3 { font-size:27px; }
+      .fact-row { grid-template-columns:63px 1fr; gap:12px; font-size:14px; }
+      .steps { gap:18px; }
+      .step h3 { font-size:16px; }
+      .step p { font-size:13px; }
+      .admissions-grid { grid-template-columns:1fr; gap:28px; }
+      .admissions-copy>p { max-width:560px; }
+      .download { min-height:85px; }
+      .eligibility { padding:24px; gap:22px; }
+      .eligibility h3 { font-size:19px; }
+      .eligibility .btn { padding-inline:20px; font-size:14px; }
+      .seminar { grid-template-columns:42% 58%; }
+      .seminar-copy { padding:30px; }
+      .seminar-copy .section-title { font-size:26px; }
+      .seminar-image img { object-position:43% center; }
+      .faq-inner { grid-template-columns:1fr; gap:30px; }
+      .faq-heading>p { margin-top:12px; }
+      .footer-top { flex-direction:column; gap:24px; }
+    }
+    @media (max-width:639px) {
+      html { scroll-padding-top:86px; }
+      .wrap { width:calc(100% - 40px); }
+      .section { padding-block:54px; }
+      .eyebrow { font-size:12px; margin-bottom:9px; }
+      .section-title { font-size:27px; line-height:1.65; }
+      .header-inner { min-height:76px; width:calc(100% - 32px); gap:10px; }
+      .brand { gap:10px; }
+      .wordmark { font-size:25px; padding-right:10px; }
+      .brand-school { font-size:9px; }
+      .brand-name { font-size:19px; letter-spacing:.1em; }
+      .menu-button { width:42px; height:42px; flex-shrink:0; }
+      .main-nav { padding-inline:20px; }
+      .hero-inner { display:flex; flex-direction:column; }
+      .hero-copy { padding:33px 24px 29px; }
+      .hero-kicker { font-size:12px; }
+      .hero h1 { margin-top:17px; font-size:43px; line-height:1.5; letter-spacing:.07em; }
+      .hero-subtitle { margin-top:17px; font-size:16px; }
+      .hero-description { font-size:14px; margin-top:8px; }
+      .hero-description br { display:none; }
+      .hero-actions { flex-direction:row; gap:9px; margin-top:21px; }
+      .hero-actions .btn { min-width:0; flex:1; padding:12px 8px; font-size:14px; min-height:48px; }
+      .hero-actions .icon { width:18px; height:18px; }
+      .hero-photo { height:260px; }
+      .hero-photo>img { object-position:59% center; }
+      .hero-photo::after { width:6px; height:75px; }
+      .admission-tag { top:auto; bottom:24px; right:16px; padding:8px 14px; font-size:11px; }
+      .admission-tag strong { font-size:16px; }
+      .photo-caption { bottom:13px; right:15px; font-size:9px; }
+      .strip-inner { grid-template-columns:1fr; padding-block:4px; }
+      .strip-item,.strip-item:first-child { display:flex; flex-wrap:wrap; align-items:center; gap:3px 12px; padding:13px 0; }
+      .strip-item+ .strip-item { border-top:1px solid #ffffff25; }
+      .strip-item+ .strip-item::before { display:none; }
+      .strip-item span { font-size:11px; }
+      .strip-item strong { font-size:14px; }
+      .strip-item small { display:inline; margin:0 0 0 8px; font-size:12px; }
+      .news { padding-block:31px 5px; }
+      .news-inner { grid-template-columns:1fr; gap:7px; }
+      .news-heading { display:flex; align-items:baseline; gap:15px; }
+      .news-heading .eyebrow { font-size:11px; }
+      .news-heading h2 { font-size:18px; }
+      .news-list a { grid-template-columns:95px 80px 1fr; gap:5px 10px; padding-block:16px; }
+      .news-text { grid-column:1/-1; font-size:14px; }
+      .news-category { font-size:11px; }
+      .about-heading { grid-template-columns:1fr; gap:23px; margin-bottom:30px; }
+      .about-heading p { font-size:15px; }
+      .features { grid-template-columns:1fr; gap:32px; }
+      .feature img { aspect-ratio:1.7; }
+      .feature h3 { font-size:21px; margin-top:5px; }
+      .feature h3 br { display:none; }
+      .feature p { font-size:15px; margin-top:10px; }
+      .feature-label { margin-top:17px; font-size:12px; }
+      .heading-row { margin-bottom:26px; }
+      .heading-row>p { margin-top:15px; }
+      .course-grid { grid-template-columns:1fr; gap:22px; }
+      .course-card { padding:27px 24px; }
+      .course-card h3 { font-size:29px; }
+      .course-card>p { font-size:15px; margin-top:15px; }
+      .course-facts { margin-top:20px; }
+      .fact-row { grid-template-columns:68px 1fr; font-size:14px; }
+      .course-area { text-align:left; font-size:13px; }
+      .course-area strong { display:block; margin-bottom:5px; }
+      .course-note { text-align:left; font-size:12px; margin-top:12px; }
+      .learning-header { text-align:left; }
+      .learning-header p { font-size:15px; margin-top:14px; }
+      .steps { grid-template-columns:1fr; margin-top:29px; gap:0; }
+      .step { padding:0 0 25px 60px; min-height:105px; border-top:0; border-left:1px solid #ccd9d0; margin-left:17px; }
+      .step:last-child { padding-bottom:0; border-left-color:transparent; }
+      .step::before { display:none; }
+      .step-number { position:absolute; left:-18px; top:0; width:36px; height:36px; background:var(--pale); border-radius:50%; text-align:center; font-size:23px; line-height:36px; }
+      .step h3 { margin-top:0; font-size:18px; padding-top:1px; }
+      .step p { font-size:14px; margin-top:6px; }
+      .learning-note { text-align:left; margin-top:12px; font-size:12px; }
+      .support-note { margin-top:25px; padding:20px; gap:15px; align-items:flex-start; }
+      .support-note .icon { width:27px; height:27px; margin-top:5px; }
+      .support-note strong { font-size:16px; }
+      .support-note p { font-size:13px; }
+      .admissions-grid { gap:24px; }
+      .recruiting { margin-top:17px; }
+      .downloads { gap:10px; }
+      .download { min-height:104px; padding:15px 13px; align-items:flex-start; }
+      .download strong { font-size:14px; }
+      .download .icon { width:16px; height:16px; margin-top:6px; }
+      .file-type { font-size:10px; }
+      .eligibility { flex-direction:column; align-items:stretch; gap:20px; padding:24px 21px; margin-top:27px; }
+      .eligibility h3 { font-size:20px; }
+      .eligibility p { font-size:14px; }
+      .eligibility .btn { width:100%; }
+      .seminar { grid-template-columns:1fr; }
+      .seminar-image { min-height:0; height:225px; }
+      .seminar-image img { object-position:center 44%; }
+      .seminar-image span { bottom:15px; left:17px; font-size:12px; }
+      .seminar-copy { padding:27px 23px; }
+      .seminar-copy .section-title { font-size:25px; }
+      .seminar-copy>p { margin-top:15px; }
+      .seminar-modes { margin-top:21px; }
+      .faq-inner { gap:24px; }
+      .faq-list summary { padding:20px 30px 20px 30px; font-size:15px; }
+      .faq-list summary::before { font-size:21px; top:18px; }
+      .faq-list summary::after { top:17px; right:0; }
+      .faq-list details>p { padding:0 15px 22px 30px; font-size:14px; }
+      .contact { padding:51px 0; }
+      .contact-title { font-size:28px; }
+      .contact p { font-size:14px; }
+      .contact-actions { flex-direction:column; gap:12px; margin-top:25px; }
+      .contact-actions .btn { width:100%; }
+      .site-footer { padding-top:32px; padding-bottom:95px; }
+      .footer-school { font-size:14px; }
+      .footer-school strong { font-size:17px; }
+      .footer-school p { font-size:12px; }
+      .footer-links { font-size:12px; gap:10px 19px; }
+      .footer-bottom { font-size:10px; margin-top:24px; }
+      .mobile-actions { position:fixed; z-index:35; bottom:0; left:0; right:0; display:grid; grid-template-columns:1fr 1fr; gap:10px; padding:10px 15px calc(10px + env(safe-area-inset-bottom)); background:#fffffffa; border-top:1px solid var(--line); box-shadow:0 -3px 15px #243d3b08; }
+      .mobile-actions .btn { min-height:45px; font-size:14px; padding:10px; }
+      .toast { bottom:92px; font-size:13px; padding:13px 18px; text-align:center; width:calc(100% - 40px); }
+    }
+    @media (max-width:359px) { .brand-school { font-size:8px; } .wordmark { font-size:22px; } .brand-name { font-size:17px; } .hero h1 { font-size:38px; } .hero-copy { padding-inline:20px; } .hero-kicker { letter-spacing:0; font-size:11px; } .hero-actions .btn { font-size:12px; } .course-card { padding-inline:20px; } .downloads { grid-template-columns:1fr; } .download { min-height:78px; } }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition:none!important; } }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4h6a4 4 0 0 1 3 1.5A4 4 0 0 1 15 4h6v15h-6a4 4 0 0 0-3 1.5A4 4 0 0 0 9 19H3z"/><path d="M12 5.5v15"/></symbol>
+    <symbol id="i-talk" viewBox="0 0 24 24"><path d="M21 11a8.5 8.5 0 0 1-9 8 10 10 0 0 1-3-.5L3 21l1.7-5A7.4 7.4 0 0 1 3 11a8.5 8.5 0 0 1 9-8 8.5 8.5 0 0 1 9 8Z"/><path d="M8 10h8M8 14h5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m3 6 9 7 9-7"/></symbol>
+  </svg>
+  <a class="skip" href="#main">本文へ移動する</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="モリイ通信教育部 トップ">
+        <span class="wordmark" aria-hidden="true">morii</span>
+        <span><span class="brand-school">盛岡医療福祉スポーツ専門学校</span><span class="brand-name">通信教育部</span></span>
+      </a>
+      <button class="menu-button" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="main-nav" id="main-nav" aria-label="メインメニュー">
+        <a href="#about">学びの特色</a><a href="#courses">コース紹介</a><a href="#admissions">入学案内</a><a href="#faq">よくある質問</a>
+        <a class="btn btn-primary header-cta" href="#" data-demo>資料請求・お問い合わせ</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="hero-kicker">社会福祉士・精神保健福祉士 通信教育</p>
+          <h1 id="hero-title">学びを、<br><em>誰かの力</em>に。</h1>
+          <p class="hero-subtitle">働きながら、福祉の国家資格へ。</p>
+          <p class="hero-description">今の暮らしを大切にしながら、次の一歩を。<br>モリイは北海道・東北で学ぶあなたに寄り添い、<br>資格取得への道のりを支えます。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#courses"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>コースを知る</a>
+            <a class="btn btn-outline" href="#seminar"><svg class="icon" aria-hidden="true"><use href="#i-talk"/></svg>説明会を知る</a>
+          </div>
+        </div>
+        <figure class="hero-photo">
+          <img src="assets/hero.jpg" width="2000" height="587" alt="屋外で笑顔を見せる女性" fetchpriority="high">
+          <div class="admission-tag">社会人・既卒の方へ<strong>2027年度生 募集</strong></div>
+          <figcaption class="photo-caption">MORII CORRESPONDENCE EDUCATION</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="course-strip" aria-label="設置課程と修業年限">
+      <div class="wrap strip-inner">
+        <div class="strip-item"><span>社会福祉士を目指す</span><strong>一般養成課程<small>1年6か月</small></strong></div>
+        <div class="strip-item"><span>精神保健福祉士を目指す</span><strong>一般養成課程<small>1年6か月</small></strong></div>
+        <div class="strip-item"><span>精神保健福祉士を目指す</span><strong>短期養成課程<small>9か月</small></strong></div>
+      </div>
+    </div>
+    <section class="news" aria-labelledby="news-title">
+      <div class="wrap news-inner">
+        <div class="news-heading"><span class="eyebrow">NEWS</span><h2 id="news-title">お知らせ</h2></div>
+        <ul class="news-list"><li><a href="#" data-demo><time datetime="2026-10-01">2026.10.01</time><span class="news-category">入学案内</span><span class="news-text">令和9年度生の出願受付が始まりました。</span></a></li></ul>
+      </div>
+    </section>
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-heading">
+          <div><span class="eyebrow">LEARNING WITH MORII</span><h2 class="section-title serif" id="about-title">その一歩に、<br>モリイの伴走を。</h2></div>
+          <p>仕事や家庭と学びを両立したい。<br>これまでの経験を、福祉の現場で活かしたい。<br>そんな思いを持つ一人ひとりに、学習相談から国家試験対策まで。通信教育でも、人とつながる学びがあります。</p>
+        </div>
+        <div class="features">
+          <article class="feature"><img src="assets/learning.jpg" width="1000" height="667" alt="スクーリングで講師の説明を聞く受講生" loading="lazy"><span class="feature-label">自宅学習 ＋ スクーリング</span><h3>暮らしに合わせて学び、<br>仲間と理解を深める。</h3><p>テキストやレポートによる自宅学習を中心に、スクーリングで実践を学びます。仕事や家庭と両立しながら、国家試験の受験資格取得を目指せます。</p></article>
+          <article class="feature"><img src="assets/career.jpg" width="1000" height="667" alt="教室で資料を読みながら学ぶ受講生たち" loading="lazy"><span class="feature-label">国家試験までのサポート</span><h3>一人で抱え込まない。<br>合格まで、ともに進む。</h3><p>学習の質問や相談を受け付けるほか、学習会や国家試験対策講座を実施。オンデマンド配信も活用しながら、理解を積み重ねていきます。</p></article>
+          <article class="feature"><img src="assets/hero.jpg" width="2000" height="587" alt="穏やかな表情で笑う女性" loading="lazy"><span class="feature-label">学び始めるあなたを応援</span><h3>経験を次の力へ。<br>キャリアの可能性を広げる。</h3><p>大学等での学びや実務経験から、あなたに合う課程を確認できます。教育訓練給付制度の対象課程についても、募集要項でご案内しています。</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="section courses" id="courses" aria-labelledby="courses-title">
+      <div class="wrap">
+        <div class="heading-row"><div><span class="eyebrow">COURSES</span><h2 class="section-title" id="courses-title">目指す資格から、学びを選ぶ。</h2></div><p>あなたの学歴や経験に合わせて選べる3つの課程。<br>社会福祉士・精神保健福祉士への道を支えます。</p></div>
+        <div class="course-grid">
+          <article class="course-card"><span class="course-kind">SOCIAL WORKER</span><h3>社会福祉士</h3><span class="course-label">通信教育コース ／ 一般養成課程</span><p>生活の中でさまざまな課題を抱える方を支え、福祉の制度やサービスにつなぐ専門職を目指します。</p><dl class="course-facts"><div class="fact-row"><dt>修業年限</dt><dd>1年6か月 <small>4月入学〜翌年9月卒業</small></dd></div><div class="fact-row"><dt>定員</dt><dd>100名</dd></div><div class="fact-row"><dt>入学資格</dt><dd>4年制大学等卒業、<br>または学歴に応じた実務経験等</dd></div></dl><a class="btn btn-outline" href="#" data-demo>社会福祉士コースの詳細</a></article>
+          <article class="course-card mental"><span class="course-kind">MENTAL HEALTH SOCIAL WORKER</span><h3>精神保健福祉士</h3><span class="course-label">通信教育コース ／ 一般・短期養成課程</span><p>こころの健康に関わる課題を持つ方の相談に応じ、地域での生活や社会参加を支える専門職を目指します。</p><dl class="course-facts"><div class="fact-row"><dt>一般課程</dt><dd>1年6か月 ／ 定員40名</dd></div><div class="fact-row"><dt>短期課程</dt><dd>9か月 ／ 定員80名</dd></div><div class="fact-row"><dt>入学資格</dt><dd>学歴・履修科目・資格・<br>実務経験等により異なります</dd></div></dl><a class="btn btn-outline" href="#" data-demo>精神保健福祉士コースの詳細</a></article>
+        </div>
+        <p class="course-area"><strong>募集地域</strong>北海道・青森県・岩手県・秋田県・宮城県・山形県・福島県</p>
+        <p class="course-note">※入学資格の詳しい条件は、各課程の募集要項でご確認ください。</p>
+      </div>
+    </section>
+    <section class="section" id="learning" aria-labelledby="learning-title">
+      <div class="wrap">
+        <div class="learning-header"><span class="eyebrow">HOW TO LEARN</span><h2 class="section-title" id="learning-title">毎日の学びが、資格につながる。</h2><p>自宅学習を軸に、対面での学びと実習を組み合わせて進みます。</p></div>
+        <ol class="steps">
+          <li class="step"><span class="step-number" aria-hidden="true">1</span><h3>自宅学習・レポート</h3><p>テキストで学び、レポートを作成。学習計画に沿って進めます。</p></li>
+          <li class="step"><span class="step-number" aria-hidden="true">2</span><h3>科目認定試験</h3><p>科目ごとの試験を通して、学習した内容の理解を確認します。</p></li>
+          <li class="step"><span class="step-number" aria-hidden="true">3</span><h3>スクーリング</h3><p>講義やグループワークで、現場に必要な知識と実践力を学びます。</p></li>
+          <li class="step"><span class="step-number" aria-hidden="true">4</span><h3>ソーシャルワーク実習</h3><p>医療機関や福祉施設などで、専門職としての役割を学びます。</p></li>
+          <li class="step"><span class="step-number" aria-hidden="true">5</span><h3>修了・国家試験へ</h3><p>課程を修了して受験資格を取得し、国家試験合格を目指します。</p></li>
+        </ol>
+        <p class="learning-note">※入学時に実務経験の要件を満たす方は、実習が免除される場合があります。</p>
+        <div class="support-note"><svg class="icon" aria-hidden="true"><use href="#i-talk"/></svg><div><strong>学習の悩みも、気軽に相談できます。</strong><p>学習相談や質問への対応、学習会、国家試験対策講座など、修了と合格に向けたサポートを行います。</p></div></div>
+      </div>
+    </section>
+    <section class="section admissions" id="admissions" aria-labelledby="admissions-title">
+      <div class="wrap">
+        <div class="admissions-grid">
+          <div class="admissions-copy"><span class="eyebrow">ADMISSIONS 2027</span><h2 class="section-title" id="admissions-title">新しい一歩を、<br>ここから。</h2><span class="recruiting">2027年度生 出願受付中</span><p>コースの内容、学費、出願方法などは、<br>パンフレット・募集要項からご確認いただけます。</p></div>
+          <div class="downloads" aria-label="入学案内資料">
+            <a class="download" href="#" data-demo><span><strong>パンフレット2027</strong><span class="file-type">PDF</span></span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a class="download" href="#" data-demo><span><strong>募集要項</strong><span class="file-type">PDF</span></span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a class="download" href="#" data-demo><span><strong>出願書類<br>手書き用</strong><span class="file-type">PDF</span></span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a class="download" href="#" data-demo><span><strong>出願書類<br>入力用</strong><span class="file-type">WORD</span></span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a class="download" href="#" data-demo><span><strong>実務経験コード<br>社会福祉士</strong><span class="file-type">PDF</span></span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+            <a class="download" href="#" data-demo><span><strong>実務経験コード<br>精神保健福祉士</strong><span class="file-type">PDF</span></span><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+        <div class="eligibility"><div><h3>自分に合う課程を知りたい方へ</h3><p>学歴や実務経験から、出願資格を確認してみましょう。</p></div><a class="btn btn-primary" href="#" data-demo>出願資格シミュレーション</a></div>
+      </div>
+    </section>
+    <section class="section" id="seminar" aria-labelledby="seminar-title">
+      <div class="wrap seminar">
+        <figure class="seminar-image"><img src="assets/learning.jpg" width="1000" height="667" alt="講師が教室で受講生に説明する様子" loading="lazy"><span>学びの雰囲気を、もっと身近に。</span></figure>
+        <div class="seminar-copy"><span class="eyebrow">INFORMATION SESSION</span><h2 class="section-title" id="seminar-title">まずは、説明会で<br>お話ししませんか。</h2><p>学習の進め方や入学の条件など、気になることをご相談ください。会場とオンラインで説明会を開催しています。</p><div class="seminar-modes"><div class="seminar-mode"><strong>会場での説明会</strong><span>盛岡をはじめ、北海道・東北各地で開催</span></div><div class="seminar-mode"><strong>オンライン説明会</strong><span>ご自宅などから参加いただけます</span></div></div><a class="btn btn-primary" href="#" data-demo>説明会の日程確認・お申し込み</a></div>
+      </div>
+    </section>
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-inner">
+        <div class="faq-heading"><span class="eyebrow">QUESTIONS &amp; ANSWERS</span><h2 class="section-title" id="faq-title">よくある質問</h2><p>学び始める前の疑問に<br>お答えします。</p></div>
+        <div class="faq-list">
+          <details><summary>受講に年齢制限はありますか？</summary><p>受講要件を満たしていれば、年齢にかかわらず学んでいただけます。さまざまな年齢・経歴の方が、資格取得に向けて学習しています。</p></details>
+          <details><summary>初めての通信教育でも、学習を進められますか？</summary><p>自宅でのテキスト学習とレポート作成が中心です。学校の学習スケジュールを目安に進め、分からないことは専任教員へ相談できます。</p></details>
+          <details><summary>スクーリングは土日にも開催されますか？</summary><p>仕事と両立して学べるよう、基本的に土日祝日に行います。社会福祉士コースには平日開催の日程もあります。詳しくは各課程の案内をご確認ください。</p></details>
+          <details><summary>実務経験があれば、実習は免除されますか？</summary><p>入学時点で所定の実務経験要件を満たすことが必要です。対象となる業務や経験年数など、詳しい条件は募集要項と学校への確認をお願いします。</p></details>
+          <details><summary>学習や手続きについて、個別に相談できますか？</summary><p>受講生の質問や相談を受け付けています。来校やオンラインでの個別相談も可能ですので、一人で抱えずにご相談ください。</p></details>
+        </div>
+      </div>
+    </section>
+    <section class="contact" aria-labelledby="contact-title"><div class="wrap"><span class="eyebrow">YOUR NEXT STEP</span><h2 class="contact-title" id="contact-title">あなたの「学びたい」を、<br>ここから。</h2><p>コースのこと、入学のこと。<br>まずは資料や説明会で、モリイの学びを知ってください。</p><div class="contact-actions"><a class="btn btn-primary" href="#" data-demo><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>資料を請求する</a><a class="btn btn-white" href="#" data-demo><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>お問い合わせ</a></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-school">MCL 盛岡医療福祉スポーツ専門学校<strong>通信教育部</strong><p>〒020-0025 岩手県盛岡市大沢川原3-5-18</p></div><nav class="footer-links" aria-label="フッターメニュー"><a href="#" data-demo>学校について</a><a href="#" data-demo>アクセス</a><a href="#" data-demo>プライバシーポリシー</a><a href="#top">ページの先頭へ</a></nav></div><div class="footer-bottom"><p>© MCL 盛岡医療福祉スポーツ専門学校 通信教育部</p><p>検討用サンプル ／ 外部リンク・申込・資料はダミーです。</p></div></div></footer>
+  <div class="mobile-actions" aria-label="入学をご検討の方へ"><a class="btn btn-outline" href="#seminar">説明会に参加</a><a class="btn btn-primary" href="#" data-demo>資料を請求</a></div>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <script>
+    (() => {
+      const menuButton = document.querySelector('.menu-button');
+      const navigation = document.querySelector('#main-nav');
+      const toast = document.querySelector('.toast');
+      let toastTimer;
+      const closeMenu = () => {
+        menuButton.setAttribute('aria-expanded', 'false');
+        menuButton.setAttribute('aria-label', 'メニューを開く');
+        navigation.classList.remove('is-open');
+      };
+      menuButton.addEventListener('click', () => {
+        const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+        menuButton.setAttribute('aria-expanded', String(!isOpen));
+        menuButton.setAttribute('aria-label', isOpen ? 'メニューを開く' : 'メニューを閉じる');
+        navigation.classList.toggle('is-open', !isOpen);
+      });
+      navigation.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+      document.addEventListener('click', event => {
+        if (!event.target.closest('.site-header')) closeMenu();
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && menuButton.getAttribute('aria-expanded') === 'true') {
+          closeMenu();
+          menuButton.focus();
+        }
+      });
+      window.matchMedia('(min-width: 992px)').addEventListener('change', closeMenu);
+      document.querySelectorAll('[data-demo]').forEach(link => {
+        link.addEventListener('click', event => {
+          event.preventDefault();
+          clearTimeout(toastTimer);
+          toast.textContent = 'サンプルページのため、リンク先は準備中です。';
+          toast.classList.add('is-visible');
+          toastTimer = setTimeout(() => toast.classList.remove('is-visible'), 3500);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
